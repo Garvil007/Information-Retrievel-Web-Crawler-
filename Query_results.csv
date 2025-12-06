@@ -1,0 +1,53 @@
+Original_Query,Processed_Query,Spell_Checking_Applied,Query_Expansion_Applied,Top_K_Used,Rank,Relevance_Score,Document,URL
+quantum computing,quantum computing,Yes,No,10,1,0.0781,wiki_Qubit.html,https://en.wikipedia.org/wiki/Qubit
+quantum computing,quantum computing,Yes,No,10,2,0.076,wiki_Quantum_simulator.html,https://en.wikipedia.org/wiki/Quantum_simulator
+quantum computing,quantum computing,Yes,No,10,3,0.0697,wiki_Quantum_algorithms.html,https://en.wikipedia.org/wiki/Quantum_algorithms
+quantum computing,quantum computing,Yes,No,10,4,0.0655,wiki_Post-quantum_cryptography.html,https://en.wikipedia.org/wiki/Post-quantum_cryptography
+quantum computing,quantum computing,Yes,No,10,5,0.0617,wiki_Born_rule.html,https://en.wikipedia.org/wiki/Born_rule
+quantum computing,quantum computing,Yes,No,10,6,0.0603,wiki_Quantum_computing.html,https://en.wikipedia.org/wiki/Quantum_computing
+quantum computing,quantum computing,Yes,No,10,7,0.0545,wiki_Wave_interference.html,https://en.wikipedia.org/wiki/Wave_interference
+quantum computing,quantum computing,Yes,No,10,8,0.0345,wiki_Adder_(electronics).html,https://en.wikipedia.org/wiki/Adder_(electronics)
+quantum computing,quantum computing,Yes,No,10,9,0.0333,wiki_Quantum_measurement.html,https://en.wikipedia.org/wiki/Quantum_measurement
+quantum computing,quantum computing,Yes,No,10,10,0.0333,wiki_Measurement_in_quantum_mechanics.html,https://en.wikipedia.org/wiki/Measurement_in_quantum_mechanics
+entnglement,web entanglement,Yes,Yes,5,1,0.0213,wiki_Qubit.html,https://en.wikipedia.org/wiki/Qubit
+entnglement,web entanglement,Yes,Yes,5,2,0.0212,wiki_Quantum_computing.html,https://en.wikipedia.org/wiki/Quantum_computing
+entnglement,web entanglement,Yes,Yes,5,3,0.019,wiki_Quantum_simulator.html,https://en.wikipedia.org/wiki/Quantum_simulator
+entnglement,web entanglement,Yes,Yes,5,4,0.0181,wiki_Deterministic.html,https://en.wikipedia.org/wiki/Deterministic
+entnglement,web entanglement,Yes,Yes,5,5,0.0154,wiki_Quantum_algorithms.html,https://en.wikipedia.org/wiki/Quantum_algorithms
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,1,0.0438,wiki_Wave_interference.html,https://en.wikipedia.org/wiki/Wave_interference
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,2,0.0411,wiki_Born_rule.html,https://en.wikipedia.org/wiki/Born_rule
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,3,0.0352,wiki_Qubit.html,https://en.wikipedia.org/wiki/Qubit
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,4,0.0282,wiki_Linear_combination.html,https://en.wikipedia.org/wiki/Linear_combination
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,5,0.0247,wiki_Deterministic.html,https://en.wikipedia.org/wiki/Deterministic
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,6,0.023,wiki_Quantum_computing.html,https://en.wikipedia.org/wiki/Quantum_computing
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,7,0.0218,wiki_Bit.html,https://en.wikipedia.org/wiki/Bit
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,8,0.0201,wiki_Measurement_in_quantum_mechanics.html,https://en.wikipedia.org/wiki/Measurement_in_quantum_mechanics
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,9,0.0201,wiki_Quantum_measurement.html,https://en.wikipedia.org/wiki/Quantum_measurement
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,10,0.017,wiki_Quantum_algorithms.html,https://en.wikipedia.org/wiki/Quantum_algorithms
+superposition principle,rationale rule principle of superposition superposition precept principle superposition principle,No,Yes,15,11,0.0166,wiki_Turing_machine.html,https://en.wikipedia.org/wiki/Turing_machine
+quantum algorithm,quantum algorithm,Yes,No,8,1,0.1026,wiki_Quantum_algorithms.html,https://en.wikipedia.org/wiki/Quantum_algorithms
+quantum algorithm,quantum algorithm,Yes,No,8,2,0.0554,wiki_Quantum_computing.html,https://en.wikipedia.org/wiki/Quantum_computing
+quantum algorithm,quantum algorithm,Yes,No,8,3,0.0503,wiki_Post-quantum_cryptography.html,https://en.wikipedia.org/wiki/Post-quantum_cryptography
+quantum algorithm,quantum algorithm,Yes,No,8,4,0.0433,wiki_Non-deterministic.html,https://en.wikipedia.org/wiki/Non-deterministic
+quantum algorithm,quantum algorithm,Yes,No,8,5,0.0318,wiki_Adder_(electronics).html,https://en.wikipedia.org/wiki/Adder_(electronics)
+quantum algorithm,quantum algorithm,Yes,No,8,6,0.0263,wiki_Qubit.html,https://en.wikipedia.org/wiki/Qubit
+quantum algorithm,quantum algorithm,Yes,No,8,7,0.0251,wiki_Born_rule.html,https://en.wikipedia.org/wiki/Born_rule
+quantum algorithm,quantum algorithm,Yes,No,8,8,0.0247,wiki_Quantum_simulator.html,https://en.wikipedia.org/wiki/Quantum_simulator
+decoherence,decoherence,No,No,12,1,0.0263,wiki_Born_rule.html,https://en.wikipedia.org/wiki/Born_rule
+decoherence,decoherence,No,No,12,2,0.0257,wiki_Quantum_computing.html,https://en.wikipedia.org/wiki/Quantum_computing
+decoherence,decoherence,No,No,12,3,0.0238,wiki_Wave_interference.html,https://en.wikipedia.org/wiki/Wave_interference
+decoherence,decoherence,No,No,12,4,0.0202,wiki_Measurement_in_quantum_mechanics.html,https://en.wikipedia.org/wiki/Measurement_in_quantum_mechanics
+decoherence,decoherence,No,No,12,5,0.0202,wiki_Quantum_measurement.html,https://en.wikipedia.org/wiki/Quantum_measurement
+decoherence,decoherence,No,No,12,6,0.012,wiki_Qubit.html,https://en.wikipedia.org/wiki/Qubit
+decoherence,decoherence,No,No,12,7,0.0111,wiki_Quantum_algorithms.html,https://en.wikipedia.org/wiki/Quantum_algorithms
+decoherence,decoherence,No,No,12,8,0.0103,wiki_Post-quantum_cryptography.html,https://en.wikipedia.org/wiki/Post-quantum_cryptography
+quantum gates,Gates quantum gate logic gate Bill Gates gates,No,Yes,5,1,0.0862,wiki_Adder_(electronics).html,https://en.wikipedia.org/wiki/Adder_(electronics)
+quantum gates,Gates quantum gate logic gate Bill Gates gates,No,Yes,5,2,0.067,wiki_Qubit.html,https://en.wikipedia.org/wiki/Qubit
+quantum gates,Gates quantum gate logic gate Bill Gates gates,No,Yes,5,3,0.065,wiki_Quantum_algorithms.html,https://en.wikipedia.org/wiki/Quantum_algorithms
+quantum gates,Gates quantum gate logic gate Bill Gates gates,No,Yes,5,4,0.0619,wiki_Quantum_computing.html,https://en.wikipedia.org/wiki/Quantum_computing
+quantum gates,Gates quantum gate logic gate Bill Gates gates,No,Yes,5,5,0.0547,wiki_Quantum_simulator.html,https://en.wikipedia.org/wiki/Quantum_simulator
+
+# BATCH PROCESSING SUMMARY
+# Total queries in CSV: 6
+# Successfully processed: 6
+# Total results returned: 47

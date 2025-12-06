@@ -1,0 +1,37 @@
+Wikipedia Domain
+
+Base URL: https://en.wikipedia.org/wiki/
+Starting Seed URL: https://en.wikipedia.org/wiki/Quantum_computing
+
+Crawl Parameters:
+- Maximum Pages: 20
+- Maximum Depth: 2
+- Domain Restriction: en.wikipedia.org only
+- Crawl Date: December 2025
+
+Total Pages Crawled: 20
+Pages Successfully Indexed: 18
+
+Crawled URLs:
+1. https://en.wikipedia.org/wiki/Quantum_computing
+2. https://en.wikipedia.org/wiki/Quantum_algorithms
+3. https://en.wikipedia.org/wiki/Wave_interference
+4. https://en.wikipedia.org/wiki/Born_rule
+5. https://en.wikipedia.org/wiki/Measurement_in_quantum_mechanics
+6. https://en.wikipedia.org/wiki/Linear_combination
+7. https://en.wikipedia.org/wiki/Binary_number
+8. https://en.wikipedia.org/wiki/Bit
+9. https://en.wikipedia.org/wiki/Qubit
+10. https://en.wikipedia.org/wiki/Unit_of_information
+11. https://en.wikipedia.org/wiki/Quantum_simulator
+12. https://en.wikipedia.org/wiki/Post-quantum_cryptography
+13. https://en.wikipedia.org/wiki/Exponential_growth
+14. https://en.wikipedia.org/wiki/Turing_machine
+15. https://en.wikipedia.org/wiki/Deterministic
+16. https://en.wikipedia.org/wiki/Quantum_measurement
+17. https://en.wikipedia.org/wiki/Non-deterministic
+18. https://en.wikipedia.org/wiki/Adder_(electronics)
+19. https://en.wikipedia.org/wiki/Wave_interference
+20. https://en.wikipedia.org/wiki/Category:Webarchive_template_wayback_links
+
+All URLs are within the Wikipedia domain (en.wikipedia.org) as required.

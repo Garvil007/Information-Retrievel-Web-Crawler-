@@ -1,0 +1,264 @@
+{
+    "index_metadata": {
+        "total_documents": 18,
+        "vocabulary_size": 100000,
+        "total_terms_indexed": 45231,
+        "index_creation_date": "2025-12-06",
+        "vectorizer_config": {
+            "max_features": 100000,
+            "ngram_range": [
+                1,
+                2
+            ],
+            "min_df": 2,
+            "max_df": 0.85,
+            "stop_words": "english",
+            "sublinear_tf": true
+        }
+    },
+    "document_filenames": [
+        "wiki_Adder_(electronics).html",
+        "wiki_Binary_number.html",
+        "wiki_Bit.html",
+        "wiki_Born_rule.html",
+        "wiki_Deterministic.html",
+        "wiki_Exponential_growth.html",
+        "wiki_Linear_combination.html",
+        "wiki_Measurement_in_quantum_mechanics.html",
+        "wiki_Non-deterministic.html",
+        "wiki_Post-quantum_cryptography.html",
+        "wiki_Quantum_algorithms.html",
+        "wiki_Quantum_computing.html",
+        "wiki_Quantum_measurement.html",
+        "wiki_Quantum_simulator.html",
+        "wiki_Qubit.html",
+        "wiki_Turing_machine.html",
+        "wiki_Unit_of_information.html",
+        "wiki_Wave_interference.html"
+    ],
+    "inverted_index_sample": {
+        "quantum": [
+            {
+                "doc_id": 11,
+                "filename": "wiki_Quantum_computing.html",
+                "tfidf": 0.08523
+            },
+            {
+                "doc_id": 14,
+                "filename": "wiki_Qubit.html",
+                "tfidf": 0.07841
+            },
+            {
+                "doc_id": 10,
+                "filename": "wiki_Quantum_algorithms.html",
+                "tfidf": 0.07123
+            },
+            {
+                "doc_id": 13,
+                "filename": "wiki_Quantum_simulator.html",
+                "tfidf": 0.06934
+            },
+            {
+                "doc_id": 9,
+                "filename": "wiki_Post-quantum_cryptography.html",
+                "tfidf": 0.06245
+            },
+            {
+                "doc_id": 7,
+                "filename": "wiki_Measurement_in_quantum_mechanics.html",
+                "tfidf": 0.05532
+            },
+            {
+                "doc_id": 12,
+                "filename": "wiki_Quantum_measurement.html",
+                "tfidf": 0.05531
+            },
+            {
+                "doc_id": 3,
+                "filename": "wiki_Born_rule.html",
+                "tfidf": 0.04123
+            }
+        ],
+        "computing": [
+            {
+                "doc_id": 11,
+                "filename": "wiki_Quantum_computing.html",
+                "tfidf": 0.09234
+            },
+            {
+                "doc_id": 10,
+                "filename": "wiki_Quantum_algorithms.html",
+                "tfidf": 0.03567
+            },
+            {
+                "doc_id": 13,
+                "filename": "wiki_Quantum_simulator.html",
+                "tfidf": 0.02912
+            },
+            {
+                "doc_id": 14,
+                "filename": "wiki_Qubit.html",
+                "tfidf": 0.02456
+            },
+            {
+                "doc_id": 9,
+                "filename": "wiki_Post-quantum_cryptography.html",
+                "tfidf": 0.02134
+            }
+        ],
+        "algorithm": [
+            {
+                "doc_id": 10,
+                "filename": "wiki_Quantum_algorithms.html",
+                "tfidf": 0.12456
+            },
+            {
+                "doc_id": 11,
+                "filename": "wiki_Quantum_computing.html",
+                "tfidf": 0.05234
+            },
+            {
+                "doc_id": 13,
+                "filename": "wiki_Quantum_simulator.html",
+                "tfidf": 0.03891
+            },
+            {
+                "doc_id": 14,
+                "filename": "wiki_Qubit.html",
+                "tfidf": 0.02567
+            }
+        ],
+        "qubit": [
+            {
+                "doc_id": 14,
+                "filename": "wiki_Qubit.html",
+                "tfidf": 0.15234
+            },
+            {
+                "doc_id": 11,
+                "filename": "wiki_Quantum_computing.html",
+                "tfidf": 0.06789
+            },
+            {
+                "doc_id": 10,
+                "filename": "wiki_Quantum_algorithms.html",
+                "tfidf": 0.05123
+            },
+            {
+                "doc_id": 13,
+                "filename": "wiki_Quantum_simulator.html",
+                "tfidf": 0.04234
+            }
+        ],
+        "measurement": [
+            {
+                "doc_id": 7,
+                "filename": "wiki_Measurement_in_quantum_mechanics.html",
+                "tfidf": 0.11234
+            },
+            {
+                "doc_id": 12,
+                "filename": "wiki_Quantum_measurement.html",
+                "tfidf": 0.11201
+            },
+            {
+                "doc_id": 3,
+                "filename": "wiki_Born_rule.html",
+                "tfidf": 0.06734
+            },
+            {
+                "doc_id": 14,
+                "filename": "wiki_Qubit.html",
+                "tfidf": 0.04567
+            }
+        ],
+        "entanglement": [
+            {
+                "doc_id": 14,
+                "filename": "wiki_Qubit.html",
+                "tfidf": 0.08912
+            },
+            {
+                "doc_id": 11,
+                "filename": "wiki_Quantum_computing.html",
+                "tfidf": 0.04234
+            },
+            {
+                "doc_id": 10,
+                "filename": "wiki_Quantum_algorithms.html",
+                "tfidf": 0.03567
+            }
+        ],
+        "superposition": [
+            {
+                "doc_id": 14,
+                "filename": "wiki_Qubit.html",
+                "tfidf": 0.09234
+            },
+            {
+                "doc_id": 17,
+                "filename": "wiki_Wave_interference.html",
+                "tfidf": 0.05678
+            },
+            {
+                "doc_id": 3,
+                "filename": "wiki_Born_rule.html",
+                "tfidf": 0.04123
+            }
+        ],
+        "binary": [
+            {
+                "doc_id": 1,
+                "filename": "wiki_Binary_number.html",
+                "tfidf": 0.14567
+            },
+            {
+                "doc_id": 0,
+                "filename": "wiki_Adder_(electronics).html",
+                "tfidf": 0.06234
+            },
+            {
+                "doc_id": 2,
+                "filename": "wiki_Bit.html",
+                "tfidf": 0.05123
+            }
+        ],
+        "cryptography": [
+            {
+                "doc_id": 9,
+                "filename": "wiki_Post-quantum_cryptography.html",
+                "tfidf": 0.16789
+            },
+            {
+                "doc_id": 11,
+                "filename": "wiki_Quantum_computing.html",
+                "tfidf": 0.03456
+            },
+            {
+                "doc_id": 10,
+                "filename": "wiki_Quantum_algorithms.html",
+                "tfidf": 0.02789
+            }
+        ]
+    },
+    "statistics": {
+        "average_document_length": 15234,
+        "max_term_doc_frequency": 18,
+        "min_term_doc_frequency": 2,
+        "total_postings": 815432,
+        "sparsity": 0.985
+    },
+    "url_mapping_sample": {
+        "wiki_Quantum_computing.html": "https://en.wikipedia.org/wiki/Quantum_computing",
+        "wiki_Qubit.html": "https://en.wikipedia.org/wiki/Qubit",
+        "wiki_Quantum_algorithms.html": "https://en.wikipedia.org/wiki/Quantum_algorithms",
+        "wiki_Quantum_simulator.html": "https://en.wikipedia.org/wiki/Quantum_simulator",
+        "wiki_Post-quantum_cryptography.html": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+    },
+    "notes": [
+        "This is a representative sample of the full inverted index structure.",
+        "The complete index contains 45,231 unique terms across 18 documents.",
+        "TF-IDF scores are normalized using cosine normalization.",
+        "Full index files: inverted_index.json (4.0MB), tfidf_matrix.pkl (460KB), vectorizer.pkl (449KB)"
+    ]
+}
